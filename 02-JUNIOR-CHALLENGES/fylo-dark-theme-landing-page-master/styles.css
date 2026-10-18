@@ -274,7 +274,7 @@ button:hover {
   align-items: center;
   background-color: var(--navy-800);
   border-radius: 5px;
-  padding: 2em 6em;
+  padding: 2em 6em 2.5em 6em;
   box-sizing: border-box;
 }
 .get-early-access__title {
@@ -292,6 +292,7 @@ button:hover {
   flex-direction: row;
   column-gap: 2em;
   width: 100%;
+  position: relative;
 }
 
 .get-early-access__email-field {
@@ -305,6 +306,20 @@ button:hover {
 
 .get-early-access__btn {
   flex: 0 0 auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.warning-message {
+  color: var(--red-500);
+  font-size: 0.8em;
+  align-self: flex-start;
+  position: absolute;
+  top: 100%; /* justo debajo del flex container */
+  left: 0;
+  margin: 0.5em 0 0 2em;
 }
 
 /* FOOTER */

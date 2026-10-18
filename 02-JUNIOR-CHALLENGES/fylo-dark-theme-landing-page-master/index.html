@@ -207,7 +207,7 @@
           extremely generous. If you have any questions, our support team would
           be happy to help you.
         </p>
-        <form class="get-early-access__form" action="#" method="POST">
+        <form class="get-early-access__form" novalidate>
           <label for="GET-email" class="visually-hidden">Email Address</label>
           <input
             class="get-early-access__email-field"
@@ -217,7 +217,19 @@
             aria-describedby="email-message"
             required
           />
-          <button class="get-early-access__btn">Get Started For Free</button>
+          <button
+            class="get-early-access__btn"
+            type="submit"
+            aria-label="submit email"
+          >
+            Get Started For Free
+          </button>
+          <span
+            class="warning-message hidden"
+            id="email-message"
+            aria-live="polite"
+            >Please enter a valid email address</span
+          >
         </form>
       </section>
     </main>

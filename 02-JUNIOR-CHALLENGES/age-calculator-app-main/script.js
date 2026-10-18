@@ -21,15 +21,14 @@ form.addEventListener("submit", (event) => {
     const isValidField = inputElement.checkValidity();
     warningMessages.textContent = "";
 
+    inputElement.classList.toggle("invalid", !isValidField);
+    labelElement.classList.toggle("invalid", !isValidField);
+
     if (!isValidField) {
       warningMessages.textContent = "This field is required";
-      inputElement.classList.toggle("invalid", !isValidField);
-      labelElement.classList.toggle("invalid", !isValidField);
       isValidForm = false;
     } else {
       dateForm[index] = inputElement.value;
-      inputElement.classList.toggle("invalid", !isValidField);
-      labelElement.classList.toggle("invalid", !isValidField);
     }
   });
 
