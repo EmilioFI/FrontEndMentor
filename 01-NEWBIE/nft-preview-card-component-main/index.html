@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | NFT preview card component</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="product-card">
+      <div class="product-card__image-container">
+        <a href="#">
+          <img
+            class="product-card__image"
+            src="./images/image-equilibrium.jpg"
+            alt="Equilibrium #3429"
+          />
+          <svg
+            class="product-card__view-icon"
+            width="48"
+            height="80"
+            aria-hidden="true"
+          >
+            <use href="./images/iconos.svg#icon-view"></use>
+          </svg>
+        </a>
+      </div>
+
+      <h1 class="product-card__title"><a href="#">Equilibrium #3429</a></h1>
+
+      <p class="product-card__description">
+        Our Equilibrium collection promotes balance and calm.
+      </p>
+      <div class="product-card__info">
+        <div class="product-card__price-info">
+          <svg width="24" height="40" aria-hidden="true">
+            <use href="./images/iconos.svg#icon-ethereum"></use>
+          </svg>
+          <span>0.041 ETH</span>
+        </div>
+
+        <div class="product-card__time-info">
+          <svg width="17" height="26" aria-hidden="true">
+            <use href="./images/iconos.svg#icon-clock"></use>
+          </svg>
+          <span> 3 days left</span>
+        </div>
+      </div>
+      <footer class="product-card__footer">
+        <img src="./images/image-avatar.png" alt="Avatar of Jules Wyvern" />
+        <span class="product-card__atribution"
+          >Creation of <a href="#">Jules Wyvern</a></span
+        >
+      </footer>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Emilio FI</a>.
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+:root {
+  --blue-500: hsl(215, 51%, 70%);
+  --cyan-400: hsl(178, 100%, 50%);
+
+  --blue-950: hsl(217, 54%, 11%);
+  --blue-900: hsl(216, 50%, 16%);
+  --blue-800: hsl(215, 32%, 27%);
+}
+body {
+  font-family: "Outfit", sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--blue-950);
+  color: var(--blue-500);
+  font-size: 18px;
+}
+
+a {
+  color: white;
+}
+a:hover {
+  color: var(--cyan-400);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+  background-color: var(--blue-900);
+  border-radius: 12px;
+  height: auto;
+  max-width: 350px;
+  padding: 1.3em;
+  box-shadow: 0 20px 5px 20px rgba(0, 0, 0, 0.08);
+}
+.product-card__image-container {
+  border-radius: 12px;
+  position: relative;
+}
+
+.product-card__image {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card__view-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: none;
+}
+.product-card__image:hover {
+  opacity: 0.5;
+}
+
+.product-card__image-container:hover .product-card__view-icon {
+  opacity: 1;
+}
+
+.product-card__image-container:hover {
+  background-color: var(--cyan-400);
+}
+
+.product-card__title {
+  color: white;
+  font-size: 1.2em;
+  font-weight: 500;
+}
+
+.product-card__description {
+  font-weight: 300;
+}
+.product-card__info {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--blue-800);
+  font-size: 0.9em;
+  padding-bottom: 1em;
+}
+
+.product-card__price-info {
+  display: flex;
+  align-items: center;
+  color: var(--cyan-400);
+}
+.product-card__time-info {
+  display: flex;
+  align-items: center;
+  column-gap: 7px;
+}
+
+.product-card__footer {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 0.8em;
+}
+
+.product-card__footer img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid white;
+}
+.product-card__atribution {
+  font-size: 0.9em;
+  font-weight: 300;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
