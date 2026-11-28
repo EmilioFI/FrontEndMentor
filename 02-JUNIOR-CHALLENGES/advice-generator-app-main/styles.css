@@ -64,16 +64,11 @@ body {
   border-radius: 50%;
   align-content: center;
   justify-content: center;
-  transition:
-    box-shadow 0.2s ease,
-    transform 0.2s ease;
+  transition: box-shadow 0.2s ease;
   cursor: pointer;
 }
 .advice-button:hover {
   box-shadow: 0 0 40px var(--green-300);
-  transition:
-    box-shadow 0.2s ease,
-    transform 0.2s ease;
 }
 
 .attribution {

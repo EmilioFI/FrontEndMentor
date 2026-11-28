@@ -39,11 +39,7 @@ body.dark-theme {
   --card-bg-hover: hsl(229, 27%, 28%);
   --text-color2: hsl(230, 22%, 74%);
   --text-color1: hsl(0, 100%, 100%);
-  --color-toggle: linear-gradient(
-    90deg,
-    hsl(210, 79%, 56%),
-    hsl(146, 68%, 55%)
-  );
+  --color-toggle: var(--toggle-gradient);
 }
 
 body {
