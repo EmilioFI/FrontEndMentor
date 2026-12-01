@@ -43,6 +43,8 @@ npm-debug.log*
 .env.test.local
 .env.production.local
 
+App_desktop-first.css
+
 # Testing
 /coverage
 
