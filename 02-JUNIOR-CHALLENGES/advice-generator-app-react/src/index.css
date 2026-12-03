@@ -1,0 +1,97 @@
+:root {
+  --blue-200: hsl(193, 38%, 86%);
+  --green-300: hsl(150, 100%, 66%);
+
+  /* Neutral */
+
+  --blue-600: hsl(217, 19%, 38%);
+  --blue-900: hsl(217, 19%, 24%);
+  --blue-950: hsl(218, 23%, 16%);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--blue-950);
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  font-family: "Manrope", sans-serif;
+  gap: 2.2em;
+  margin: 0 1em;
+}
+
+.advice-generator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--blue-900);
+  max-width: 550px;
+  width: 100%;
+  height: 350px;
+  border-radius: 15px;
+  padding: 3em 3em 4.5em;
+  position: relative;
+  gap: 1.2em;
+  box-sizing: border-box;
+}
+.advice-id {
+  color: var(--green-300);
+  font-weight: 300;
+  font-size: 0.8em;
+  letter-spacing: 4px;
+}
+.advice-text {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  color: var(--blue-200);
+  font-size: 1.6em;
+  text-align: center;
+}
+
+.divider img {
+  width: 100%;
+  display: block;
+}
+.advice-button {
+  position: absolute;
+  bottom: -32px;
+  background-color: var(--green-300);
+  width: 64px;
+  height: 64px;
+  border: 0;
+  border-radius: 50%;
+  align-content: center;
+  justify-content: center;
+  transition: box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.advice-button:hover {
+  box-shadow: 0 0 40px var(--green-300);
+}
+
+.advice-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+  box-shadow: none;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  color: var(--blue-200);
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+@media (max-width: 768px) {
+  .advice-generator {
+    height: 350px;
+    padding: 3em 1.5em;
+  }
+  .advice-text {
+    font-size: 1.4em;
+  }
+}
