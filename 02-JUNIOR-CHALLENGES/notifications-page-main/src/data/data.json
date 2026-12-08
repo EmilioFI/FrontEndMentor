@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "user": {
+      "name": "Mark Webber",
+      "avatar": "/images/avatar-mark-webber.webp"
+    },
+    "type": "reaction",
+    "action": "reacted to your recent post",
+    "target": {
+      "type": "post",
+      "title": "My first tournament today!"
+    },
+    "time": "1m ago",
+    "isRead": false
+  },
+  {
+    "id": 2,
+    "user": {
+      "name": "Angela Gray",
+      "avatar": "/images/avatar-angela-gray.webp"
+    },
+    "type": "follow",
+    "action": "followed you",
+    "target": null,
+    "time": "5m ago",
+    "isRead": false
+  },
+  {
+    "id": 3,
+    "user": {
+      "name": "Jacob Thompson",
+      "avatar": "/images/avatar-jacob-thompson.webp"
+    },
+    "type": "group_join",
+    "action": "has joined your group",
+    "target": {
+      "type": "group",
+      "title": "Chess Club"
+    },
+    "time": "1 day ago",
+    "isRead": false
+  },
+  {
+    "id": 4,
+    "user": {
+      "name": "Rizky Hasanuddin",
+      "avatar": "/images/avatar-rizky-hasanuddin.webp"
+    },
+    "type": "message",
+    "action": "sent you a private message",
+    "target": null,
+    "message": "Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and I'm already having lots of fun and improving my game.",
+    "time": "5 days ago",
+    "isRead": true
+  },
+  {
+    "id": 5,
+    "user": {
+      "name": "Kimberly Smith",
+      "avatar": "/images/avatar-kimberly-smith.webp"
+    },
+    "type": "comment",
+    "action": "commented on your picture",
+    "target": {
+      "type": "picture",
+      "image": "/images/image-chess.webp"
+    },
+    "time": "1 week ago",
+    "isRead": true
+  },
+  {
+    "id": 6,
+    "user": {
+      "name": "Nathan Peterson",
+      "avatar": "/images/avatar-nathan-peterson.webp"
+    },
+    "type": "reaction",
+    "action": "reacted to your recent post",
+    "target": {
+      "type": "post",
+      "title": "5 end-game strategies to increase your win rate"
+    },
+    "time": "2 weeks ago",
+    "isRead": true
+  },
+  {
+    "id": 7,
+    "user": {
+      "name": "Anna Kim",
+      "avatar": "/images/avatar-anna-kim.webp"
+    },
+    "type": "group_leave",
+    "action": "left the group",
+    "target": {
+      "type": "group",
+      "title": "Chess Club"
+    },
+    "time": "2 weeks ago",
+    "isRead": false
+  }
+]
