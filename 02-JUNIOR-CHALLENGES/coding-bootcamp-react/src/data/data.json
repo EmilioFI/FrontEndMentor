@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Tanya Sinclair",
+    "role": "UX Engineer",
+    "quote": "I’ve been interested in coding for a while but never taken the jump, until now. I couldn’t recommend this course enough. I’m now in the job of my dreams and so excited about the future.",
+    "image": "/images/image-tanya.jpg"
+  },
+  {
+    "id": 2,
+    "name": "John Tarkpor",
+    "role": "Junior Front-end Developer",
+    "quote": "If you want to lay the best foundation possible I’d recommend taking this course. The depth the instructors go into is incredible. I now feel so confident about starting up as a professional developer.",
+    "image": "/images/image-john.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Jane Doe",
+    "role": "Software Engineer",
+    "quote": "This course has been a game-changer for me. The hands-on projects and real-world examples have helped me build a strong portfolio and land my dream job.",
+    "image": "/images/image-jane.jpg"
+  }
+]
